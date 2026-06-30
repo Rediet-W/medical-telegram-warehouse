@@ -1,10 +1,4 @@
-# --- Secrets and Environment ---
-# NEVER commit your API keys or DB passwords
 .env
-.env.*
-
-# --- Python & Virtual Environments ---
-# Compiled bytecode, dependencies, and venv
 __pycache__/
 *.py[cod]
 *$py.class
@@ -13,14 +7,9 @@ venv/
 env/
 
 # --- Data Lake & Local Storage ---
-# You want to ignore the raw data and downloaded images
 data/raw/telegram_messages/
 data/raw/images/
-# If you have other local data caches, add them here
-data/cache/
 
-# --- Database & Logs ---
-# Database files (if you used local SQLite/PostgreSQL files)
 *.db
 *.sqlite
 *.sqlite3
