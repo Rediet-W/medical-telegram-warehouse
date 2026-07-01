@@ -51,6 +51,22 @@ Test: dbt test
 - `api/`: FastAPI application code.
 - `data/`: Raw data lake (ignored in git).
 
+## 🚀 Analytical API (Task 4)
+We developed a FastAPI-based REST API to expose the enriched data warehouse directly to end-users and analytical dashboards. This allows for real-time querying of our Telegram marketing performance data.
+
+### Features
+- **Top Products:** Retrieve the most mentioned products across all channels.
+- **Channel Activity:** Track posting frequency and engagement trends per channel.
+- **Message Search:** Keyword-based search to identify specific content.
+- **Visual Content Stats:** Analyze engagement metrics (`avg_views`) categorized by object detection results (promotional, product_display, etc.).
+
+### How to Run the API
+1. Ensure your virtual environment is active.
+2. Navigate to the project root and run:
+   ```bash
+   uvicorn api.main:app --reload
+
+The API documentation is automatically generated via OpenAPI/Swagger. You can test all endpoints directly from the /docs interface in your browser.
 
 
 
